@@ -1,4 +1,4 @@
-package nivel_3;
+package nivel_3.ejemplos;
 
 public class Ejemplo2 {
 

@@ -1,4 +1,4 @@
-package nivel_3;
+package nivel_3.ejercicio3;
 
 import java.util.Scanner;
 

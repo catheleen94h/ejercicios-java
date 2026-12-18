@@ -1,4 +1,4 @@
-package nivel_3;
+package nivel_3.ejercicio2;
 
 import java.util.HashMap;
 import java.util.Map;
