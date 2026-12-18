@@ -1,4 +1,4 @@
-package nivel_3;
+package nivel_3.ejercicio1;
 
 import java.util.ArrayList;
 import java.util.List;

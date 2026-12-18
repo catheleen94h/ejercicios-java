@@ -1,4 +1,4 @@
-package nivel_3;
+package nivel_3.ejercicio4;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;
