@@ -25,7 +25,7 @@ public class Ejercicio14 {
                 System.out.println("Valor a pagar: "+ valorTotal);
             }
 
-
+            scanner.close();
         }catch (InputMismatchException e){
             System.out.println("Tipo de dato ingresado invalido");
         }
