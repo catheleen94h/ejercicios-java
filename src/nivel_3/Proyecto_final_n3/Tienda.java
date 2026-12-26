@@ -85,5 +85,9 @@ public class Tienda {
                         .count();
    }
 
+    public Producto obtenerProducto(int id) {
+        return consultarProductos.get(id);
+    }
+
 }
 
