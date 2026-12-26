@@ -1,6 +1,4 @@
-package Test;
-
-import JUnit.PruebaEdad;
+package JUnit;
 
 import org.junit.jupiter.api.Test;
 
@@ -11,9 +9,12 @@ public class PruebaEdadTest {
     @Test
     void probarMayorDeEdad() {
 
-        assertTrue(PruebaEdad.esMayorDeEdad(20));
+        assertTrue(PruebaEdad.esMayorDeEdad(25));
 
-        assertFalse(PruebaEdad.esMayorDeEdad(15));
+        assertFalse(PruebaEdad.esMayorDeEdad(16));
+
+
+        assertEquals(25, PruebaEdad.sumar(10, 15));
 
     }
 
