@@ -55,6 +55,7 @@ public class Producto {
         System.out.println("Producto: " + nombre);
         System.out.println("Precio: $" + precio);
         System.out.println("Cantidad: " + cantidad);
+        System.out.println();
     }
 
 
