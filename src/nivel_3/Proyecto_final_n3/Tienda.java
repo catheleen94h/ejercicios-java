@@ -53,7 +53,7 @@ public class Tienda {
    public void actualizarProducto(int id, String nombre, double precio, int cantidad){
        if(consultarProductos.get(id) != null){
 
-             if(precio<0){
+           if(precio<0){
                throw new IllegalArgumentException("El precio debe ser positivo");
            }else if(cantidad<0){
                throw new IllegalArgumentException("La cantidad debe ser positiva");
@@ -86,6 +86,7 @@ public class Tienda {
    }
 
     public Producto obtenerProducto(int id) {
+
         return consultarProductos.get(id);
     }
 

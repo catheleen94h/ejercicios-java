@@ -87,9 +87,7 @@ public class Main {
                         System.out.println("Opción inválida");
                         break;
 
-
                 }
-
 
             } catch (InputMismatchException e) {
                 System.out.println("Tipo de dato erroneo, se pespera un número");
@@ -99,9 +97,7 @@ public class Main {
             }
         }
 
-
         scanner.close();
-
 
     }
         public static void menu(){
@@ -121,9 +117,6 @@ public class Main {
             System.out.println("Seleccione una opción: ");
 
         }
-
-
-
 
 
 }
